@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:05.476
+Fine-tuning starts with a model that somebody else has trained.
+
+00:00:05.916 --> 00:00:09.700
+This is the base model, and training can’t repair a wrong choice.
+
+00:00:10.170 --> 00:00:11.950
+First, read the licence.
+
+00:00:11.950 --> 00:00:13.381
+Does it allow your product?
+
+00:00:13.821 --> 00:00:16.171
+Then the languages, and the context length:
+
+00:00:16.171 --> 00:00:17.704
+how much text fits in?
+
+00:00:18.744 --> 00:00:19.794
+Then the memory.
+
+00:00:19.794 --> 00:00:24.366
+Eight billion parameters, with two bytes each, need sixteen gigabytes.
+
+00:00:25.716 --> 00:00:27.916
+Many models come in two kinds.
+
+00:00:27.916 --> 00:00:29.746
+Base continues a text.
+
+00:00:29.746 --> 00:00:31.556
+Instruct has learned to answer.
+
+00:00:31.986 --> 00:00:35.779
+Take the smallest one that nearly does the job with a good prompt.

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:02.130 --> 00:00:04.010
+Sixty examples for a training.
+
+00:00:04.010 --> 00:00:05.056
+Can you trust them?
+
+00:00:05.466 --> 00:00:08.646
+The model copies everything, also the mistakes.
+
+00:00:08.646 --> 00:00:10.566
+That’s why data quality counts.
+
+00:00:11.016 --> 00:00:12.516
+Remove the duplicates.
+
+00:00:12.516 --> 00:00:14.888
+They count twice, and teach nothing new.
+
+00:00:15.918 --> 00:00:17.518
+Repair wrong labels.
+
+00:00:17.518 --> 00:00:22.787
+In our test, with half of them wrong, only fifty-four of one hundred answers were right.
+
+00:00:23.197 --> 00:00:24.797
+Decide on one style.
+
+00:00:24.797 --> 00:00:26.899
+Two styles teach the model to guess.
+
+00:00:27.299 --> 00:00:29.849
+And set the test set aside first.
+
+00:00:29.849 --> 00:00:32.618
+A test example in the training data is a leak.
+
+00:00:33.068 --> 00:00:35.762
+Then your score looks great, and it’s worth nothing.

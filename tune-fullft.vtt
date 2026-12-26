@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.480
+A model with seven billion parameters fits on this card.
+
+00:00:05.480 --> 00:00:06.705
+Its training doesn’t.
+
+00:00:07.135 --> 00:00:11.339
+In full fine-tuning, every weight is trained, and that needs memory.
+
+00:00:11.759 --> 00:00:13.639
+Each weight gets a gradient.
+
+00:00:13.639 --> 00:00:15.770
+It says in which direction it should move.
+
+00:00:16.160 --> 00:00:19.757
+The optimizer, Adam, keeps two more numbers for each weight.
+
+00:00:20.157 --> 00:00:24.001
+And the activations, the results in between, grow with the batch.
+
+00:00:24.931 --> 00:00:27.510
+Together, that’s about one hundred gigabytes.
+
+00:00:27.990 --> 00:00:29.960
+Smaller batches save some of it.
+
+00:00:29.960 --> 00:00:32.219
+Training fewer weights saves most of it.

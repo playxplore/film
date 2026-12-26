@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:04.670
+The training is over, and the loss is low.
+
+00:00:04.670 --> 00:00:06.211
+Is the new model better?
+
+00:00:06.631 --> 00:00:08.201
+The loss can’t tell you that.
+
+00:00:08.201 --> 00:00:09.380
+An eval can.
+
+00:00:09.800 --> 00:00:14.649
+Give the same test set to the new model, to the old one, and to your best prompt.
+
+00:00:15.129 --> 00:00:17.690
+None of them has seen these examples before.
+
+00:00:18.950 --> 00:00:22.769
+Check the old skills, too, and the safety, the cost and the speed.
+
+00:00:24.089 --> 00:00:27.439
+With twenty examples, a small difference can be luck.
+
+00:00:27.439 --> 00:00:29.381
+With three hundred, you see more.
+
+00:00:29.791 --> 00:00:33.404
+If a good prompt is just as good, you may not need the training.

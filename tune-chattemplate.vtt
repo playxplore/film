@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:03.920
+You send a list of messages.
+
+00:00:03.920 --> 00:00:07.192
+But a model reads only one long row of tokens.
+
+00:00:07.612 --> 00:00:10.290
+The chat template turns the list into this row.
+
+00:00:10.750 --> 00:00:14.622
+Special tokens mark who is speaking, and where each message ends.
+
+00:00:15.632 --> 00:00:18.782
+At the end, it opens the turn of the assistant.
+
+00:00:18.782 --> 00:00:20.977
+Now the model knows that it should answer.
+
+00:00:21.387 --> 00:00:26.245
+Our tiny model learned with one template, and got one hundred of one hundred right.
+
+00:00:27.555 --> 00:00:29.975
+Without the token that opens the answer:
+
+00:00:29.975 --> 00:00:30.775
+zero.
+
+00:00:30.775 --> 00:00:32.592
+And there’s no error message.
+
+00:00:33.072 --> 00:00:37.315
+So always use the template of the tokenizer, in training and in use.

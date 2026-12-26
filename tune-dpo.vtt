@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.050
+RLHF needs a reward model in between.
+
+00:00:05.050 --> 00:00:06.202
+Can we leave it out?
+
+00:00:06.662 --> 00:00:08.112
+DPO can.
+
+00:00:08.112 --> 00:00:10.548
+It learns directly from pairs of answers.
+
+00:00:10.968 --> 00:00:14.341
+The better one is called chosen, the worse one rejected.
+
+00:00:15.651 --> 00:00:21.025
+With each step, the chosen answer becomes more likely, and the rejected one less likely.
+
+00:00:22.355 --> 00:00:25.375
+A frozen copy of the model is the reference.
+
+00:00:25.375 --> 00:00:28.232
+Beta says how far the model may move away from it.
+
+00:00:28.652 --> 00:00:31.304
+Go on for too long, and the language breaks.
+
+00:00:31.784 --> 00:00:34.238
+So watch the answers, and stop in time.

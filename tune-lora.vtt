@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:02.380 --> 00:00:05.380
+A company wants its model to write short tickets.
+
+00:00:05.380 --> 00:00:07.893
+But full fine-tuning changes every weight.
+
+00:00:08.363 --> 00:00:10.613
+LoRA leaves all these weights as they are.
+
+00:00:10.613 --> 00:00:11.604
+They’re frozen.
+
+00:00:12.504 --> 00:00:16.406
+Beside a big matrix, it puts two small ones, A and B.
+
+00:00:17.506 --> 00:00:19.476
+The input takes both ways.
+
+00:00:19.476 --> 00:00:24.693
+Matrix A makes it narrow, matrix B makes it wide again, and the results are added.
+
+00:00:25.743 --> 00:00:26.343
+How narrow?
+
+00:00:26.343 --> 00:00:27.243
+That’s the rank.
+
+00:00:27.243 --> 00:00:28.797
+Here, the rank is four.
+
+00:00:29.817 --> 00:00:34.507
+The training changes only A and B, so the file that you save is small.
+
+00:00:34.507 --> 00:00:35.849
+It’s called an adapter.
+
+00:00:36.629 --> 00:00:39.229
+Switch it off, and the old model is back.
+
+00:00:39.229 --> 00:00:40.788
+Or merge it into the weights.

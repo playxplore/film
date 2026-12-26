@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:04.870
+This model can answer questions about a thing.
+
+00:00:04.870 --> 00:00:06.722
+Now it learns to write tickets.
+
+00:00:07.152 --> 00:00:09.993
+After the training, nearly all the tickets are right.
+
+00:00:11.193 --> 00:00:14.093
+But ask the old question, and it writes a ticket.
+
+00:00:14.093 --> 00:00:15.634
+The old skill is gone.
+
+00:00:16.044 --> 00:00:17.964
+That’s catastrophic forgetting.
+
+00:00:17.964 --> 00:00:20.495
+The training only rewards the new examples.
+
+00:00:20.905 --> 00:00:22.435
+The remedy is simple:
+
+00:00:22.435 --> 00:00:24.773
+mix in some examples of the old skill.
+
+00:00:25.213 --> 00:00:28.075
+In our test, one in ten was enough to keep it.
+
+00:00:28.475 --> 00:00:32.362
+And test the old skills after every training, or your users will.

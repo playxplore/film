@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.368
+Ten customers, and each one wants a model of their own.
+
+00:00:05.798 --> 00:00:08.413
+Ten full models need ten times the memory.
+
+00:00:08.803 --> 00:00:12.253
+But a LoRA is only a small file, an adapter.
+
+00:00:12.253 --> 00:00:14.370
+So all of them share one base model.
+
+00:00:16.000 --> 00:00:20.126
+Each request says which adapter it needs, and the server puts it in.
+
+00:00:20.526 --> 00:00:22.206
+Is there only one job?
+
+00:00:22.206 --> 00:00:24.314
+Then merge the adapter into the weights.
+
+00:00:25.314 --> 00:00:29.009
+The extra step is gone, and it’s one normal model again.
+
+00:00:29.439 --> 00:00:31.909
+After merging, run your eval once more.

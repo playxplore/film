@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:02.150 --> 00:00:05.114
+Somewhere in the training data, there’s a private text.
+
+00:00:05.524 --> 00:00:09.224
+If it’s there several times, the model can learn it by heart.
+
+00:00:09.224 --> 00:00:10.558
+That’s memorization.
+
+00:00:11.888 --> 00:00:15.446
+A stranger types only the beginning, and the model goes on.
+
+00:00:15.876 --> 00:00:18.490
+You can’t simply delete one text from the weights.
+
+00:00:18.970 --> 00:00:23.243
+So remove private data before the training, and the repeated lines, too.
+
+00:00:24.503 --> 00:00:28.567
+Fine-tuning can also weaken the safety rules that the model had learned.
+
+00:00:29.047 --> 00:00:32.131
+So attack your own model, before somebody else does.

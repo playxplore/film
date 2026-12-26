@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:04.999
+In training, the model guesses each next token.
+
+00:00:05.819 --> 00:00:08.704
+The loss says how surprised it was by the right one.
+
+00:00:09.104 --> 00:00:11.354
+But the question comes from the customer.
+
+00:00:11.354 --> 00:00:13.540
+The model shouldn’t learn to write that.
+
+00:00:14.020 --> 00:00:15.890
+So a loss mask covers it.
+
+00:00:15.890 --> 00:00:19.052
+The model reads these tokens, but they don’t count.
+
+00:00:19.472 --> 00:00:22.505
+Only the answer counts, and the token that ends it.
+
+00:00:23.565 --> 00:00:27.153
+Forget this end token, and the model never learns to stop.
+
+00:00:27.573 --> 00:00:29.793
+The loss still goes down nicely.
+
+00:00:29.793 --> 00:00:31.802
+So look at the mask before you train.

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:02.050 --> 00:00:04.420
+The answers of your model aren’t good enough.
+
+00:00:04.420 --> 00:00:06.464
+There are three ways to repair that.
+
+00:00:06.864 --> 00:00:08.334
+Begin with the prompt.
+
+00:00:08.334 --> 00:00:12.526
+It gives the model clear instructions, and it costs almost nothing.
+
+00:00:12.936 --> 00:00:15.736
+Is knowledge missing, like today’s prices?
+
+00:00:15.736 --> 00:00:17.036
+Then use RAG.
+
+00:00:17.036 --> 00:00:19.487
+It looks them up, and puts them into the prompt.
+
+00:00:20.807 --> 00:00:23.707
+Does it know enough, but still behave the wrong way?
+
+00:00:23.707 --> 00:00:25.234
+Then fine-tuning can help.
+
+00:00:25.634 --> 00:00:26.804
+The order matters:
+
+00:00:26.804 --> 00:00:29.570
+prompt first, then RAG, and then fine-tuning.
+
+00:00:29.980 --> 00:00:32.250
+And before all three, you need an eval.
+
+00:00:32.250 --> 00:00:34.374
+Without it, you can’t see what helped.

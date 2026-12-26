@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.619
+Training moves the weights in many small steps.
+
+00:00:05.029 --> 00:00:07.579
+The learning rate says how big each step is.
+
+00:00:07.579 --> 00:00:10.333
+Too small, and almost nothing happens.
+
+00:00:11.573 --> 00:00:13.506
+Too big, and the model breaks.
+
+00:00:13.966 --> 00:00:16.685
+One pass through all examples is an epoch.
+
+00:00:17.715 --> 00:00:21.515
+Keep some examples aside, and measure the loss on them, too.
+
+00:00:21.515 --> 00:00:23.246
+That’s the validation loss.
+
+00:00:23.646 --> 00:00:27.696
+When it rises again, the model is learning its examples by heart.
+
+00:00:27.696 --> 00:00:28.981
+This is overfitting.
+
+00:00:29.441 --> 00:00:31.942
+Then stop, and take the checkpoint from before.

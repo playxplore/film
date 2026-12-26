@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.484
+A model learns only from what you show it.
+
+00:00:04.934 --> 00:00:09.411
+One training example is an input, together with the answer that you want.
+
+00:00:10.361 --> 00:00:15.741
+Usually, it’s a small conversation, saved as one line in a JSONL file.
+
+00:00:16.161 --> 00:00:17.861
+Each message has a role:
+
+00:00:17.861 --> 00:00:20.061
+system, user, or assistant.
+
+00:00:20.061 --> 00:00:21.801
+The last one is the answer.
+
+00:00:23.151 --> 00:00:27.859
+One broken line can stop the whole training, so a small program checks them all.
+
+00:00:28.259 --> 00:00:30.739
+And show the difficult cases, too.
+
+00:00:30.739 --> 00:00:33.453
+What never appears here, the model can’t learn.

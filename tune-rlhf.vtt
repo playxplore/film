@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.130 --> 00:00:05.200
+Nobody can write the perfect answer to everything.
+
+00:00:05.200 --> 00:00:07.008
+But which of these two is better?
+
+00:00:07.448 --> 00:00:08.928
+That’s easy to say.
+
+00:00:08.928 --> 00:00:11.119
+Many such choices are preference data.
+
+00:00:11.549 --> 00:00:13.519
+A reward model learns from them.
+
+00:00:13.519 --> 00:00:15.338
+It gives points to any answer.
+
+00:00:15.768 --> 00:00:20.042
+Then the language model tries out answers, and learns to get more points.
+
+00:00:21.282 --> 00:00:22.982
+This is RLHF:
+
+00:00:22.982 --> 00:00:25.494
+reinforcement learning from human feedback.
+
+00:00:26.594 --> 00:00:28.614
+But the reward model has gaps.
+
+00:00:28.614 --> 00:00:32.208
+Without a limit, the model collects points with nonsense.
+
+00:00:32.688 --> 00:00:35.132
+So a penalty keeps it close to the original.

@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.130 --> 00:00:05.907
+Sometimes, a good answer is hard to write, but easy to check.
+
+00:00:06.347 --> 00:00:08.317
+Then a program can be the teacher.
+
+00:00:08.317 --> 00:00:09.579
+It’s called a grader.
+
+00:00:10.019 --> 00:00:15.085
+In reinforcement fine-tuning, the model tries out several answers to one question.
+
+00:00:16.215 --> 00:00:18.253
+The grader gives points to each of them.
+
+00:00:19.493 --> 00:00:23.566
+Answers above the average become more likely, the others less likely.
+
+00:00:23.956 --> 00:00:28.286
+But if the grader only counts the right words, the model just repeats them.
+
+00:00:28.726 --> 00:00:30.246
+That’s reward hacking.
+
+00:00:30.246 --> 00:00:33.536
+So make the grader strict, and read the answers yourself.

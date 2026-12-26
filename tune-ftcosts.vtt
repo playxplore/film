@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.060 --> 00:00:04.210
+What does a fine-tuned model cost?
+
+00:00:04.210 --> 00:00:05.920
+Most people think of the training.
+
+00:00:06.320 --> 00:00:08.665
+But that’s often the smallest part of the bill.
+
+00:00:09.165 --> 00:00:11.566
+Somebody has to write and check the data.
+
+00:00:11.996 --> 00:00:15.960
+A server has to run, every day, also when nobody asks.
+
+00:00:16.960 --> 00:00:22.576
+And after some months, you train again, because your inputs change, or the base model gets old.
+
+00:00:23.956 --> 00:00:28.340
+So add up a whole year, and compare it with a big model and a long prompt.
+
+00:00:28.740 --> 00:00:30.370
+And if the provider stops?
+
+00:00:30.370 --> 00:00:33.059
+Then you need your own data, and your own eval.

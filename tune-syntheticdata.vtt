@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.305
+You need three hundred examples, and you have only ten.
+
+00:00:05.735 --> 00:00:07.835
+A bigger model can write the rest.
+
+00:00:07.835 --> 00:00:09.315
+That’s synthetic data.
+
+00:00:09.705 --> 00:00:14.375
+But ask it the same thing again and again, and it writes nearly the same example.
+
+00:00:15.655 --> 00:00:17.155
+So give it variety:
+
+00:00:17.155 --> 00:00:19.975
+other things, other problems, another tone.
+
+00:00:20.415 --> 00:00:21.365
+Then filter.
+
+00:00:21.365 --> 00:00:24.541
+Rules check the form, and a judge checks the content.
+
+00:00:24.971 --> 00:00:28.861
+Copies and mistakes go out, because your model would learn them, too.
+
+00:00:29.301 --> 00:00:31.233
+Only the test set stays real.

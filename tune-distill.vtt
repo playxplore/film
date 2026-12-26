@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.130
+A big model does the job well.
+
+00:00:04.130 --> 00:00:06.831
+But it’s slow, and each answer costs money.
+
+00:00:07.271 --> 00:00:10.215
+In distillation, a small model learns from it.
+
+00:00:10.625 --> 00:00:12.425
+The big one is the teacher.
+
+00:00:12.425 --> 00:00:14.384
+It answers many real inputs.
+
+00:00:15.494 --> 00:00:17.374
+The small one is the student.
+
+00:00:17.374 --> 00:00:19.072
+It’s trained on these answers.
+
+00:00:19.492 --> 00:00:22.630
+Our student has only a small part of the teacher’s weights.
+
+00:00:23.040 --> 00:00:26.290
+With thirty examples, it learned almost nothing.
+
+00:00:26.290 --> 00:00:28.840
+With three hundred, it was nearly as good.
+
+00:00:29.240 --> 00:00:31.690
+But it learns the teacher’s mistakes, too.
+
+00:00:31.690 --> 00:00:33.382
+So check the answers first.

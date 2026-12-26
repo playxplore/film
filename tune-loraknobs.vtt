@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:04.793
+A LoRA has three settings that matter most.
+
+00:00:05.203 --> 00:00:09.796
+The rank says how wide the two small matrices are, and how much they can learn.
+
+00:00:11.136 --> 00:00:13.886
+Alpha says how strongly the LoRA counts.
+
+00:00:13.886 --> 00:00:17.659
+The correction is multiplied by alpha, divided by the rank.
+
+00:00:18.899 --> 00:00:23.937
+In our test, a small alpha learned too little, and a very big one broke the model.
+
+00:00:24.357 --> 00:00:27.417
+The target modules are the layers that get a LoRA.
+
+00:00:27.837 --> 00:00:30.451
+On the wrong layers, it learned nothing at all.
+
+00:00:30.931 --> 00:00:34.367
+So start small, change one setting at a time, and measure.

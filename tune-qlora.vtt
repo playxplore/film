@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.650
+In a LoRA training, the frozen weights need the most memory.
+
+00:00:06.810 --> 00:00:09.460
+Normally, each number has sixteen bits.
+
+00:00:09.460 --> 00:00:11.606
+QLoRA stores it with only four.
+
+00:00:12.946 --> 00:00:15.426
+This rounding is called quantization.
+
+00:00:15.426 --> 00:00:17.922
+Four bits can hold sixteen different levels.
+
+00:00:18.382 --> 00:00:20.852
+So the weights need only a quarter of the space.
+
+00:00:21.262 --> 00:00:25.849
+The two small matrices stay precise, because they learn in tiny steps.
+
+00:00:26.279 --> 00:00:29.229
+In our tiny model, four bits were still fine.
+
+00:00:29.229 --> 00:00:31.711
+With two bits, its answers fell apart.
+
+00:00:32.191 --> 00:00:34.149
+So round, and then measure again.

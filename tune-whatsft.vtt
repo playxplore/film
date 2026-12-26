@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.630
+A language model can already do a lot.
+
+00:00:04.630 --> 00:00:06.441
+But it answers in its own way.
+
+00:00:06.891 --> 00:00:10.146
+This shop wants a short ticket, and gets a polite letter.
+
+00:00:10.556 --> 00:00:15.493
+With fine-tuning, the finished model is trained a little further, on your own examples.
+
+00:00:15.913 --> 00:00:19.342
+Each example has an input, and the answer that you want.
+
+00:00:20.352 --> 00:00:25.010
+The weights move a little, again and again, until these answers become likely.
+
+00:00:26.860 --> 00:00:30.080
+Then you test it, with messages that it has never seen.
+
+00:00:30.520 --> 00:00:33.140
+Fine-tuning changes how a model behaves.
+
+00:00:33.140 --> 00:00:35.358
+For facts, there are better ways.
