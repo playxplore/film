@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.250
+Twenty people ask the same question:
+
+00:00:04.250 --> 00:00:05.411
+when do you open?
+
+00:00:05.821 --> 00:00:08.521
+The first time, the model writes the answer.
+
+00:00:08.521 --> 00:00:10.585
+That takes time, and costs money.
+
+00:00:10.985 --> 00:00:12.755
+The app keeps it in a cache.
+
+00:00:12.755 --> 00:00:15.058
+The next one gets it at once, for free.
+
+00:00:15.468 --> 00:00:18.048
+The key says what the answer depends on:
+
+00:00:18.048 --> 00:00:21.629
+the question, the prompt, the model, and the version of the data.
+
+00:00:22.029 --> 00:00:25.809
+If the opening hours change, the version changes, too.
+
+00:00:25.809 --> 00:00:27.742
+The old entry no longer fits.
+
+00:00:28.362 --> 00:00:31.542
+An answer from your own data needs your user in the key.
+
+00:00:31.542 --> 00:00:34.019
+Otherwise, somebody else could get it.
+
+00:00:34.419 --> 00:00:37.399
+And after some time, every entry goes away.
+
+00:00:37.399 --> 00:00:38.817
+That’s the time to live.

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.060 --> 00:00:05.784
+The same app runs on your laptop, in a test, and on a server.
+
+00:00:06.204 --> 00:00:09.931
+Each one needs another database, and another API key.
+
+00:00:10.341 --> 00:00:14.161
+If they stand in the code, you have to change it every time.
+
+00:00:14.161 --> 00:00:17.115
+And everybody who sees the code sees the secret.
+
+00:00:17.575 --> 00:00:19.825
+So the code only asks for a name.
+
+00:00:19.825 --> 00:00:22.293
+The value comes from an environment variable.
+
+00:00:22.713 --> 00:00:26.343
+On your laptop, a file called dot env holds the values.
+
+00:00:26.343 --> 00:00:27.425
+Git ignores it.
+
+00:00:27.845 --> 00:00:30.128
+On the server, they come from the hosting.
+
+00:00:30.578 --> 00:00:33.904
+One code, three computers, and no secret in Git.

@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:05.150
+You’re logged in, and you open your chat, number seven.
+
+00:00:05.620 --> 00:00:08.270
+Now you change the number in the address to eight.
+
+00:00:08.270 --> 00:00:09.999
+That’s somebody else’s chat.
+
+00:00:10.419 --> 00:00:12.489
+The login only says who you are.
+
+00:00:12.489 --> 00:00:15.289
+Whether you may see this chat is a second question:
+
+00:00:15.289 --> 00:00:16.397
+authorization.
+
+00:00:16.827 --> 00:00:19.882
+Without this check, you’d read a stranger’s messages.
+
+00:00:20.342 --> 00:00:22.392
+So the query asks for two things:
+
+00:00:22.392 --> 00:00:23.771
+the number, and the owner.
+
+00:00:24.171 --> 00:00:27.509
+The owner comes from the session, never from the request.
+
+00:00:27.989 --> 00:00:29.389
+Nothing is found.
+
+00:00:29.389 --> 00:00:32.983
+The answer is four oh four, as if the chat didn’t exist.

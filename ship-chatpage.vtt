@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.979
+A chat page is always in exactly one state.
+
+00:00:05.389 --> 00:00:08.208
+At first it’s empty, and shows what you could ask.
+
+00:00:08.638 --> 00:00:10.538
+After a question, it’s waiting.
+
+00:00:10.538 --> 00:00:12.798
+Then the answer arrives, and it’s streaming.
+
+00:00:13.278 --> 00:00:14.798
+Now there’s a stop button.
+
+00:00:14.798 --> 00:00:16.337
+What’s already there stays.
+
+00:00:16.947 --> 00:00:20.017
+And if the connection breaks, the state is failed.
+
+00:00:20.017 --> 00:00:23.196
+The question is still there, with a button to try again.
+
+00:00:23.646 --> 00:00:27.908
+One value holds the state, so the page never shows two things at once.
+
+00:00:28.308 --> 00:00:32.047
+And the text of the model is shown as text, never as code.

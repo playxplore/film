@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:03.950
+On your laptop, the app runs.
+
+00:00:03.950 --> 00:00:06.507
+On the server, the right Python is missing.
+
+00:00:06.947 --> 00:00:09.097
+Docker packs everything together:
+
+00:00:09.097 --> 00:00:12.067
+Linux, Python, the packages, and your code.
+
+00:00:12.067 --> 00:00:13.132
+That’s an image.
+
+00:00:13.562 --> 00:00:15.592
+A Dockerfile says how it’s built.
+
+00:00:15.592 --> 00:00:17.274
+Each step becomes a layer.
+
+00:00:17.674 --> 00:00:21.954
+If you change only your code, the layers before it come from the cache.
+
+00:00:22.414 --> 00:00:25.571
+So the packages come first, and your code comes last.
+
+00:00:26.001 --> 00:00:28.451
+A running image is called a container.
+
+00:00:28.451 --> 00:00:31.032
+It gets its key when it starts, not before.
+
+00:00:31.442 --> 00:00:33.263
+And it runs the same everywhere.

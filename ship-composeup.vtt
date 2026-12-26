@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.180
+Your app needs a database, a queue, and a worker.
+
+00:00:05.180 --> 00:00:06.607
+That’s four containers.
+
+00:00:07.057 --> 00:00:09.970
+Docker Compose describes all of them in one file.
+
+00:00:10.390 --> 00:00:12.470
+Each one is a service with a name.
+
+00:00:12.470 --> 00:00:15.107
+In their network, the name is the address.
+
+00:00:15.587 --> 00:00:19.463
+So the app finds the database under its name, not at localhost.
+
+00:00:19.893 --> 00:00:22.663
+A health check tells when the database is ready.
+
+00:00:22.663 --> 00:00:24.573
+Only then, the app starts.
+
+00:00:24.993 --> 00:00:26.943
+The data lies in a volume.
+
+00:00:26.943 --> 00:00:29.099
+It’s still there when the container is gone.
+
+00:00:29.539 --> 00:00:31.618
+And one command starts everything.

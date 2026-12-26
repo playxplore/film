@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:04.250
+Your app asks a model at a provider.
+
+00:00:04.250 --> 00:00:07.779
+And sometimes, the provider is slow, or says no.
+
+00:00:08.259 --> 00:00:10.846
+So all of it goes through one function of your own.
+
+00:00:11.326 --> 00:00:12.946
+First, it has a timeout.
+
+00:00:12.946 --> 00:00:15.135
+When the time is up, it stops waiting.
+
+00:00:15.535 --> 00:00:18.085
+If the error can pass, it tries again.
+
+00:00:18.085 --> 00:00:21.546
+That’s a retry, and each pause is longer than the last.
+
+00:00:21.956 --> 00:00:24.406
+If that doesn’t help, there’s a fallback.
+
+00:00:24.406 --> 00:00:26.094
+A second model answers.
+
+00:00:26.504 --> 00:00:28.754
+The rest of your app notices nothing.
+
+00:00:28.754 --> 00:00:30.760
+It only knows this one function.

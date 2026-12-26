@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:04.420
+A long answer takes ten seconds.
+
+00:00:04.420 --> 00:00:07.724
+If the page stays empty, that feels like forever.
+
+00:00:08.124 --> 00:00:10.454
+But the model writes it piece by piece.
+
+00:00:10.454 --> 00:00:12.604
+So pass on every piece at once.
+
+00:00:12.604 --> 00:00:13.583
+That’s streaming.
+
+00:00:14.293 --> 00:00:17.763
+The response stays open, and each piece is an event:
+
+00:00:17.763 --> 00:00:20.747
+a line that begins with data, and an empty line.
+
+00:00:21.167 --> 00:00:23.817
+On the way, the pieces can be cut anywhere.
+
+00:00:23.817 --> 00:00:25.995
+So the page collects them in a buffer.
+
+00:00:26.415 --> 00:00:29.788
+Only when an event is complete, it goes into the answer.
+
+00:00:30.238 --> 00:00:32.860
+A last event says that the answer is finished.
+
+00:00:33.570 --> 00:00:36.908
+It takes just as long, but you can start reading at once.

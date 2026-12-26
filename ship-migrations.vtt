@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:05.400
+Your app is running, and its table is full of data.
+
+00:00:05.400 --> 00:00:06.853
+Now you need a new column.
+
+00:00:07.283 --> 00:00:09.083
+You don’t change it by hand.
+
+00:00:09.083 --> 00:00:12.548
+You write a migration, a small program for one step.
+
+00:00:12.958 --> 00:00:17.528
+The migrations have numbers, and the database remembers the last one.
+
+00:00:17.528 --> 00:00:19.386
+So it only runs what’s missing.
+
+00:00:20.126 --> 00:00:24.256
+For a while, the old and the new version of the app run side by side.
+
+00:00:24.256 --> 00:00:25.993
+The table has to fit both.
+
+00:00:26.473 --> 00:00:29.261
+So first, add the column, and let it be empty.
+
+00:00:29.711 --> 00:00:31.869
+Then fill it, and switch the app over.
+
+00:00:32.299 --> 00:00:34.919
+Only at the end, remove the old column.
+
+00:00:34.919 --> 00:00:36.262
+No row is lost.

@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:03.580
+You change one line.
+
+00:00:03.580 --> 00:00:05.434
+Does the rest of your app still work?
+
+00:00:05.874 --> 00:00:07.244
+A test finds out.
+
+00:00:07.244 --> 00:00:10.393
+It sends a request, and checks the answer with assert.
+
+00:00:10.783 --> 00:00:15.368
+But a real model is slow, costs money, and answers differently each time.
+
+00:00:15.828 --> 00:00:18.498
+So the test puts a fake model in its place.
+
+00:00:18.498 --> 00:00:19.995
+It always says the same.
+
+00:00:20.455 --> 00:00:23.816
+Now all the tests run in seconds, with every change.
+
+00:00:24.256 --> 00:00:26.986
+How good the real answers are is another question.
+
+00:00:26.986 --> 00:00:28.753
+For that, there’s an eval.
+
+00:00:29.153 --> 00:00:33.252
+It asks the real model many questions, and counts the good answers.

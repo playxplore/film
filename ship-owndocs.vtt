@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.050 --> 00:00:04.825
+The assistant should answer from your own documents.
+
+00:00:05.245 --> 00:00:07.475
+Each file is cut into chunks.
+
+00:00:07.475 --> 00:00:11.129
+Each chunk gets an embedding, a list of numbers for its meaning.
+
+00:00:11.569 --> 00:00:14.611
+They’re saved in the database, together with their owner.
+
+00:00:15.021 --> 00:00:17.601
+The question becomes an embedding, too.
+
+00:00:17.601 --> 00:00:19.652
+The search finds the nearest chunks.
+
+00:00:20.052 --> 00:00:22.731
+But only among those that belong to this user.
+
+00:00:23.141 --> 00:00:27.182
+The model gets these chunks and the question, and answers with the source.
+
+00:00:27.592 --> 00:00:29.452
+If nothing fits, it says so.

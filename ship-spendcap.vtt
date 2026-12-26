@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.955
+Every answer costs money, because the provider counts tokens.
+
+00:00:06.405 --> 00:00:10.878
+One user with a small script can send ten thousand questions in a night.
+
+00:00:11.338 --> 00:00:12.618
+So there are limits.
+
+00:00:12.618 --> 00:00:17.690
+A rate limit per minute, a quota for each user and day, and a budget for the whole app.
+
+00:00:18.090 --> 00:00:21.618
+Before the model is asked, the app reserves the tokens.
+
+00:00:22.068 --> 00:00:24.677
+Afterwards, it gives back what wasn’t used.
+
+00:00:25.077 --> 00:00:30.025
+If a limit is reached, the answer is four twenty-nine, and it says when to come back.
+
+00:00:30.435 --> 00:00:32.535
+The model isn’t even asked.
+
+00:00:32.535 --> 00:00:34.486
+And the other users notice nothing.

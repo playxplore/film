@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:03.980
+A model remembers nothing.
+
+00:00:03.980 --> 00:00:06.411
+It only sees what you send with the question.
+
+00:00:06.881 --> 00:00:09.757
+So your app saves the conversation in a database.
+
+00:00:10.177 --> 00:00:15.007
+Each message becomes a row in a table, with the number of its chat and its role:
+
+00:00:15.007 --> 00:00:16.577
+user or assistant.
+
+00:00:16.987 --> 00:00:21.405
+When the next question comes, the app loads the newest messages of this chat.
+
+00:00:21.815 --> 00:00:24.943
+It sends them to the model, together with the question.
+
+00:00:25.393 --> 00:00:28.043
+Now the model knows what the little word it means.
+
+00:00:28.453 --> 00:00:31.320
+And after a restart, everything is still there.

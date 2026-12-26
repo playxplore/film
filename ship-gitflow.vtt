@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:05.285
+With Git, you save the state of your project as a commit.
+
+00:00:05.715 --> 00:00:07.615
+You choose the files first.
+
+00:00:07.615 --> 00:00:10.548
+They go into the staging area, and then into the commit.
+
+00:00:11.488 --> 00:00:13.718
+For something new, you open a branch.
+
+00:00:13.718 --> 00:00:15.677
+The main branch stays as it is.
+
+00:00:16.127 --> 00:00:18.577
+Meanwhile, somebody else changes main.
+
+00:00:18.577 --> 00:00:20.023
+Nobody has to wait.
+
+00:00:20.433 --> 00:00:23.753
+When you’re done, you open a pull request on GitHub.
+
+00:00:23.753 --> 00:00:26.200
+A colleague reads it, and the tests run.
+
+00:00:26.610 --> 00:00:30.360
+If both of you changed the same line, that’s a merge conflict.
+
+00:00:30.360 --> 00:00:32.356
+You decide which text is right.
+
+00:00:32.786 --> 00:00:35.421
+After that, your branch is merged into main.

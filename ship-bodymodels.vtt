@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:03.950
+A request brings JSON.
+
+00:00:03.950 --> 00:00:05.651
+But is it what your function needs?
+
+00:00:06.081 --> 00:00:08.461
+A Pydantic model describes it:
+
+00:00:08.461 --> 00:00:11.233
+which fields there are, their types, and their limits.
+
+00:00:11.673 --> 00:00:17.273
+FastAPI checks every request against this request model, before your function runs.
+
+00:00:17.713 --> 00:00:20.443
+This one is empty, so it breaks a limit.
+
+00:00:20.443 --> 00:00:23.194
+The answer is four twenty-two, with the reason.
+
+00:00:23.644 --> 00:00:26.957
+This one fits, and your function gets a finished object.
+
+00:00:27.777 --> 00:00:31.681
+On the way out, a response model decides which fields may leave.
+
+00:00:32.141 --> 00:00:34.427
+So the password hash stays on the server.

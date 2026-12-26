@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.360
+A chat page wants to know whether your server is running.
+
+00:00:05.360 --> 00:00:06.815
+So it sends a request.
+
+00:00:07.245 --> 00:00:11.730
+Every request has a method, such as GET, and a path, such as slash health.
+
+00:00:12.160 --> 00:00:16.742
+In FastAPI, a decorator connects the two with a Python function.
+
+00:00:17.182 --> 00:00:18.382
+That's an endpoint.
+
+00:00:18.382 --> 00:00:22.149
+The function runs, and its dictionary goes back as JSON.
+
+00:00:22.579 --> 00:00:25.779
+A path can also have a gap, a path parameter.
+
+00:00:25.779 --> 00:00:28.622
+The type hint says that only a whole number fits.
+
+00:00:29.422 --> 00:00:36.126
+If somebody sends a word, FastAPI answers with status four twenty-two, and your function never runs.
+
+00:00:37.226 --> 00:00:41.421
+And FastAPI writes the documentation itself, out of your code.

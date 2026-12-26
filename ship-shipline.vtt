@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.050 --> 00:00:05.650
+Between your change and your users, there’s a lot to check.
+
+00:00:05.650 --> 00:00:08.034
+Nobody does that by hand every time.
+
+00:00:08.464 --> 00:00:10.847
+A pipeline does it, for every change.
+
+00:00:11.287 --> 00:00:13.830
+A fresh computer, the runner, gets your code.
+
+00:00:14.240 --> 00:00:17.686
+It checks the style, runs the tests, and builds the image.
+
+00:00:18.096 --> 00:00:21.246
+If one step fails, everything after it stops.
+
+00:00:21.246 --> 00:00:22.764
+Nothing goes online.
+
+00:00:23.164 --> 00:00:28.153
+If all is green and the change is merged, the image goes online by itself.
+
+00:00:28.563 --> 00:00:31.775
+The workflow stands in a file, right next to your code.

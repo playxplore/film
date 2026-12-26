@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.110 --> 00:00:03.842
+How does an app know that it’s you?
+
+00:00:04.252 --> 00:00:07.202
+When you sign up, it doesn’t save your password.
+
+00:00:07.202 --> 00:00:10.295
+It saves a hash, and nobody can turn that back.
+
+00:00:10.715 --> 00:00:13.265
+Each user also gets a random salt.
+
+00:00:13.265 --> 00:00:15.887
+So the same password gives two different hashes.
+
+00:00:16.317 --> 00:00:20.181
+When you log in, the app makes the hash again, and compares the two.
+
+00:00:20.581 --> 00:00:24.663
+If they match, your browser gets a cookie with a random session token.
+
+00:00:25.063 --> 00:00:29.242
+It comes along with every request, so the server knows who’s asking.
+
+00:00:29.972 --> 00:00:32.172
+And the hash is slow on purpose.
+
+00:00:32.172 --> 00:00:34.281
+That makes guessing very expensive.

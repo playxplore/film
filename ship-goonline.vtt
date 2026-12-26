@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.250
+Your image runs on your laptop.
+
+00:00:04.250 --> 00:00:07.661
+Now it moves to a host, a computer that’s always on.
+
+00:00:08.061 --> 00:00:12.175
+It gets its own address, and a safe connection, HTTPS.
+
+00:00:12.615 --> 00:00:15.745
+Two instances run behind a load balancer.
+
+00:00:15.745 --> 00:00:17.272
+It shares out the visitors.
+
+00:00:17.722 --> 00:00:19.402
+Now version two comes.
+
+00:00:19.402 --> 00:00:22.613
+A new instance starts, and at first, it gets nobody.
+
+00:00:23.043 --> 00:00:26.718
+As soon as its health check says two hundred, visitors come in.
+
+00:00:27.118 --> 00:00:30.588
+The old one finishes its open answers, and stops.
+
+00:00:30.588 --> 00:00:32.444
+Then the next one is replaced.
+
+00:00:32.864 --> 00:00:35.945
+The version has changed, and nobody has noticed.
