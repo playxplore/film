@@ -1,0 +1,25 @@
+name: Copy the films from the website's repository
+on:
+  push:
+    paths: ['.github/workflows/copy.yml']
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: playxplore/playxplore.github.io
+          ref: a5d6068a92fe76b5866b728791c90214ff8833f0
+          path: site
+          sparse-checkout: film
+      - run: |
+          cp -rv site/film/* . | wc -l
+          rm -rf site
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m "The films of Python basics, Python part 2, the cloud course and Context engineering"
+          git push
