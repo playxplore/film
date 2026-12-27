@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:03.820
+You’ve rated three watches.
+
+00:00:03.820 --> 00:00:05.374
+Which one could you like next?
+
+00:00:05.854 --> 00:00:09.266
+Somebody else has rated the same ones, and nearly like you.
+
+00:00:10.096 --> 00:00:13.643
+Collaborative filtering looks for people with a similar taste.
+
+00:00:14.663 --> 00:00:17.293
+They all like a watch that you don’t know yet.
+
+00:00:17.293 --> 00:00:18.925
+So that’s your recommendation.
+
+00:00:19.325 --> 00:00:22.366
+It works without knowing anything about the watch itself.
+
+00:00:22.766 --> 00:00:25.036
+But a new customer has no ratings.
+
+00:00:25.036 --> 00:00:26.466
+That’s the cold start.
+
+00:00:26.466 --> 00:00:28.116
+Begin with what’s popular.

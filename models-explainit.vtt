@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.280
+Your model is right most of the time.
+
+00:00:04.280 --> 00:00:05.528
+But what does it look at?
+
+00:00:05.958 --> 00:00:08.158
+Take one column, and mix it up.
+
+00:00:08.158 --> 00:00:10.627
+Every watch gets the value of another one.
+
+00:00:11.377 --> 00:00:13.577
+This is permutation importance.
+
+00:00:13.577 --> 00:00:16.854
+If the score falls a lot, the model needs this column.
+
+00:00:17.264 --> 00:00:19.643
+If nothing happens, it doesn’t use it.
+
+00:00:20.543 --> 00:00:23.173
+And why did this one watch get a high score?
+
+00:00:23.173 --> 00:00:26.079
+SHAP splits it into the push of each feature.
+
+00:00:26.479 --> 00:00:27.659
+But be careful.
+
+00:00:27.659 --> 00:00:30.773
+Important for the model doesn’t mean that it’s the cause.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:02.110 --> 00:00:04.390
+Four of a hundred watches are faulty.
+
+00:00:04.390 --> 00:00:05.760
+This model says:
+
+00:00:05.760 --> 00:00:07.203
+every watch is fine.
+
+00:00:07.603 --> 00:00:10.283
+It’s right ninety-six times out of a hundred.
+
+00:00:10.283 --> 00:00:11.370
+And it’s useless.
+
+00:00:12.210 --> 00:00:14.610
+That’s the trap with imbalanced classes.
+
+00:00:14.610 --> 00:00:16.222
+Don’t look at the accuracy.
+
+00:00:17.022 --> 00:00:18.352
+Precision asks:
+
+00:00:18.352 --> 00:00:19.952
+how many of the alarms are real?
+
+00:00:19.952 --> 00:00:21.252
+Recall asks:
+
+00:00:21.252 --> 00:00:23.039
+how many faults did we find?
+
+00:00:23.469 --> 00:00:25.669
+A class weight helps in the training.
+
+00:00:25.669 --> 00:00:27.643
+A missed fault then counts much more.
+
+00:00:28.043 --> 00:00:32.410
+And if you copy rare cases, do it after the split, and never in the test.

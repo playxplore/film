@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:01.240 --> 00:00:03.490
+A line has learned to fit the flowers.
+
+00:00:03.490 --> 00:00:05.354
+But how did it know where to move?
+
+00:00:06.244 --> 00:00:09.694
+Here is the error, for every slope that the line could have.
+
+00:00:09.694 --> 00:00:10.628
+It's a valley.
+
+00:00:10.888 --> 00:00:12.968
+The machine can't see the valley.
+
+00:00:12.968 --> 00:00:15.338
+It only feels the slope under its feet.
+
+00:00:15.338 --> 00:00:16.807
+That's gradient descent.
+
+00:00:17.077 --> 00:00:19.477
+Go a step downhill, and measure again.
+
+00:00:19.477 --> 00:00:21.500
+Where it's steep, the step is big.
+
+00:00:22.380 --> 00:00:24.760
+The learning rate says how big the steps are.
+
+00:00:24.760 --> 00:00:27.006
+Too small, and it takes forever.
+
+00:00:27.306 --> 00:00:30.816
+Too big, and it jumps right over the valley, higher and higher.
+
+00:00:31.676 --> 00:00:34.526
+With a good learning rate, it reaches the bottom.
+
+00:00:34.526 --> 00:00:36.699
+That's the line with the smallest error.

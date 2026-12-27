@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.380
+A model learns its weights by itself.
+
+00:00:04.380 --> 00:00:06.108
+But some settings are up to you.
+
+00:00:06.948 --> 00:00:08.298
+How deep are the trees?
+
+00:00:08.298 --> 00:00:09.848
+How fast do they learn?
+
+00:00:09.848 --> 00:00:11.508
+These are hyperparameters.
+
+00:00:11.938 --> 00:00:14.768
+A grid search tries every combination.
+
+00:00:14.768 --> 00:00:16.821
+That gets expensive very quickly.
+
+00:00:17.751 --> 00:00:20.251
+A random search tries random ones.
+
+00:00:20.251 --> 00:00:24.224
+With nine tries, it sees nine different values of each setting.
+
+00:00:24.644 --> 00:00:28.463
+Compare them with cross-validation, and never with the test data.
+
+00:00:28.873 --> 00:00:31.323
+At the very end, the winner meets the test.
+
+00:00:31.323 --> 00:00:32.033
+Once.

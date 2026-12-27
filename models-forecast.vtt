@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:04.570
+How many watches will be ordered next week?
+
+00:00:04.570 --> 00:00:06.070
+The past gives you a clue.
+
+00:00:06.510 --> 00:00:08.090
+This is a time series:
+
+00:00:08.090 --> 00:00:09.496
+one number for each day.
+
+00:00:10.396 --> 00:00:11.776
+It goes up slowly.
+
+00:00:11.776 --> 00:00:12.846
+That’s the trend.
+
+00:00:12.846 --> 00:00:15.096
+And every Saturday, there’s a peak.
+
+00:00:15.096 --> 00:00:16.510
+That’s the seasonality.
+
+00:00:16.930 --> 00:00:19.950
+The naive forecast just repeats last week.
+
+00:00:19.950 --> 00:00:21.585
+Every model has to beat it.
+
+00:00:22.395 --> 00:00:24.995
+And for the test, never mix the days.
+
+00:00:24.995 --> 00:00:28.043
+Train on the past, and test on what comes after it.
+
+00:00:28.473 --> 00:00:30.623
+A forecast is never exact.
+
+00:00:30.623 --> 00:00:33.439
+So plan for a little more, or a little less.

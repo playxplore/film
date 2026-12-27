@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:05.100
+Red watches are faulty, blue ones are fine.
+
+00:00:05.100 --> 00:00:07.106
+No straight line can separate them.
+
+00:00:07.536 --> 00:00:11.556
+An artificial neuron takes some inputs, and gives each one a weight.
+
+00:00:12.356 --> 00:00:16.028
+It adds them up, and an activation function bends the result.
+
+00:00:16.478 --> 00:00:19.028
+One neuron can only draw one border.
+
+00:00:19.028 --> 00:00:21.174
+So put several of them into a layer.
+
+00:00:21.604 --> 00:00:24.074
+A second layer combines their borders.
+
+00:00:24.074 --> 00:00:25.971
+Now the network can close a shape.
+
+00:00:26.381 --> 00:00:27.981
+That’s a neural network:
+
+00:00:27.981 --> 00:00:31.394
+many simple parts, and the training finds all of the weights.

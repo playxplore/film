@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:02.070 --> 00:00:04.320
+Your model was good in January.
+
+00:00:04.320 --> 00:00:06.253
+Nobody has touched it since then.
+
+00:00:06.653 --> 00:00:08.353
+But the world has changed.
+
+00:00:08.353 --> 00:00:11.222
+A new supplier, and the drops of oil are bigger.
+
+00:00:12.162 --> 00:00:13.512
+That’s data drift.
+
+00:00:13.512 --> 00:00:16.423
+The model gets inputs that it has hardly ever seen.
+
+00:00:17.223 --> 00:00:18.753
+It doesn’t show an error.
+
+00:00:18.753 --> 00:00:20.895
+It just gets worse, month by month.
+
+00:00:21.765 --> 00:00:25.642
+So compare the new inputs with the training data, and set an alarm.
+
+00:00:26.112 --> 00:00:30.370
+Find the cause, train again with new data, and test before you switch.

@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:05.090
+How long does this watch run, once it’s wound?
+
+00:00:05.090 --> 00:00:07.023
+A model says forty-one hours.
+
+00:00:07.443 --> 00:00:08.743
+Is that a good model?
+
+00:00:08.743 --> 00:00:10.490
+One number alone can’t tell you.
+
+00:00:11.470 --> 00:00:12.970
+So you need a baseline.
+
+00:00:12.970 --> 00:00:15.237
+That’s the simplest guess you can think of.
+
+00:00:15.677 --> 00:00:18.177
+Here, it’s the average of all watches.
+
+00:00:18.177 --> 00:00:20.281
+It’s off by two point nine hours.
+
+00:00:21.111 --> 00:00:23.811
+A straight line is off by one point nine.
+
+00:00:23.811 --> 00:00:25.561
+So it has really learned something.
+
+00:00:25.991 --> 00:00:28.461
+Always write down the baseline first.
+
+00:00:28.461 --> 00:00:30.480
+Then every other number has a meaning.

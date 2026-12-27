@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:04.790
+This model decides who may pay later.
+
+00:00:04.790 --> 00:00:06.599
+It learned from old decisions.
+
+00:00:07.019 --> 00:00:08.999
+On average, it looks fine.
+
+00:00:08.999 --> 00:00:10.755
+So look at each group separately.
+
+00:00:11.665 --> 00:00:15.715
+Of the good customers in the old shop, nine out of ten get a yes.
+
+00:00:15.715 --> 00:00:17.922
+In the new shop, it’s one in four.
+
+00:00:18.322 --> 00:00:22.092
+The old decisions were unfair, and the model has copied them.
+
+00:00:22.092 --> 00:00:23.498
+That’s label bias.
+
+00:00:24.408 --> 00:00:28.058
+Delete the shop, and it finds another column that gives it away.
+
+00:00:28.058 --> 00:00:29.194
+That’s a proxy.
+
+00:00:29.604 --> 00:00:32.004
+The real repair is a better label:
+
+00:00:32.004 --> 00:00:34.353
+not who got a yes, but who paid back.

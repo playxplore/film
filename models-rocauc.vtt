@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.090 --> 00:00:04.320
+This model gives every watch a score.
+
+00:00:04.320 --> 00:00:05.790
+A high score means:
+
+00:00:05.790 --> 00:00:07.027
+probably faulty.
+
+00:00:07.457 --> 00:00:08.827
+Where do you draw the line?
+
+00:00:08.827 --> 00:00:10.556
+That line is the threshold.
+
+00:00:11.006 --> 00:00:13.556
+Move it down, and you find more faults.
+
+00:00:13.556 --> 00:00:15.657
+But you also get more false alarms.
+
+00:00:16.617 --> 00:00:20.053
+Draw both for every threshold, and you get the ROC curve.
+
+00:00:20.453 --> 00:00:22.873
+The area under it is the AUC.
+
+00:00:22.873 --> 00:00:25.421
+One is perfect, and a half is a coin.
+
+00:00:25.831 --> 00:00:27.831
+The curve shows what’s possible.
+
+00:00:27.831 --> 00:00:31.121
+You choose the threshold, from what each mistake costs.

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:01.220 --> 00:00:04.220
+You have a problem, and you want a machine to learn it.
+
+00:00:04.220 --> 00:00:06.073
+Which kind of learning do you need?
+
+00:00:06.383 --> 00:00:08.083
+Don't begin with the method.
+
+00:00:08.083 --> 00:00:09.416
+Begin with your data.
+
+00:00:10.316 --> 00:00:12.636
+Do your examples have the right answer?
+
+00:00:12.636 --> 00:00:14.273
+Then it's supervised learning.
+
+00:00:14.523 --> 00:00:15.723
+Is the answer a number?
+
+00:00:15.723 --> 00:00:17.023
+That's regression.
+
+00:00:17.023 --> 00:00:17.973
+Is it a name?
+
+00:00:17.973 --> 00:00:19.439
+That's classification.
+
+00:00:20.359 --> 00:00:22.359
+No answers, only data?
+
+00:00:22.359 --> 00:00:25.946
+Then unsupervised learning finds groups, or fewer columns.
+
+00:00:26.796 --> 00:00:29.126
+And if it has to act, and gets a reward?
+
+00:00:29.126 --> 00:00:30.828
+That's reinforcement learning.
+
+00:00:31.158 --> 00:00:32.358
+So ask first:
+
+00:00:32.358 --> 00:00:33.358
+what can it learn from?
+
+00:00:33.358 --> 00:00:34.545
+The rest follows.

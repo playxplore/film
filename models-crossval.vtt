@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.928
+You test your model once, and it’s off by one point nine hours.
+
+00:00:06.338 --> 00:00:08.768
+With another split, it’s two point one.
+
+00:00:08.768 --> 00:00:10.039
+Which number is right?
+
+00:00:10.969 --> 00:00:13.169
+Cross-validation doesn’t choose.
+
+00:00:13.169 --> 00:00:15.398
+It cuts the data into five folds.
+
+00:00:15.828 --> 00:00:19.477
+Each fold is the test once, and the other four are the training.
+
+00:00:19.957 --> 00:00:21.537
+So you get five numbers.
+
+00:00:21.537 --> 00:00:24.148
+Look at the average, and at how far they jump.
+
+00:00:25.058 --> 00:00:30.003
+If two models are closer together than these jumps, you can’t tell which one is better.

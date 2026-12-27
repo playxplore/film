@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:01.220 --> 00:00:03.670
+A machine looks for one kind of flower.
+
+00:00:03.670 --> 00:00:05.350
+It's right most of the time.
+
+00:00:05.350 --> 00:00:06.392
+Is that enough?
+
+00:00:06.642 --> 00:00:08.612
+It can be wrong in two ways.
+
+00:00:08.612 --> 00:00:11.771
+It can take a wrong flower, or it can miss a right one.
+
+00:00:12.631 --> 00:00:14.551
+Precision looks at what it took:
+
+00:00:14.551 --> 00:00:16.072
+how many of them are right?
+
+00:00:16.372 --> 00:00:18.522
+Recall looks at what it should find:
+
+00:00:18.522 --> 00:00:20.052
+how many of them did it get?
+
+00:00:20.962 --> 00:00:22.782
+Now it takes more flowers.
+
+00:00:22.782 --> 00:00:25.449
+Recall goes up, and precision goes down.
+
+00:00:26.309 --> 00:00:27.859
+Which one matters more?
+
+00:00:27.859 --> 00:00:30.181
+That depends on which mistake is worse for you.
+
+00:00:30.441 --> 00:00:33.491
+If both are equally bad, there's one number for both:
+
+00:00:33.491 --> 00:00:34.775
+the F1 score.

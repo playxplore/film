@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.100 --> 00:00:04.630
+One decision tree is easy to read.
+
+00:00:04.630 --> 00:00:07.521
+But change a few rows, and you get another tree.
+
+00:00:08.001 --> 00:00:09.601
+So don’t trust one tree.
+
+00:00:09.601 --> 00:00:10.509
+Plant many.
+
+00:00:11.349 --> 00:00:16.820
+In a random forest, each tree gets its own random rows, and its own random features.
+
+00:00:18.700 --> 00:00:20.721
+So the trees make different mistakes.
+
+00:00:21.641 --> 00:00:24.934
+Each one makes a guess, and the forest takes the average.
+
+00:00:25.384 --> 00:00:27.764
+Too high and too low cancel out.
+
+00:00:27.764 --> 00:00:30.170
+That’s why the crowd is better than one tree.

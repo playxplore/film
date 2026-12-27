@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.130 --> 00:00:04.410
+Something is wrong with this machine.
+
+00:00:04.410 --> 00:00:07.003
+But there are hardly any examples of a fault.
+
+00:00:07.483 --> 00:00:09.053
+So don’t learn the faults.
+
+00:00:09.053 --> 00:00:10.224
+Learn what’s normal.
+
+00:00:11.064 --> 00:00:12.934
+That’s anomaly detection.
+
+00:00:12.934 --> 00:00:15.840
+It reports what’s far away from everything normal.
+
+00:00:16.880 --> 00:00:19.910
+This power is normal, and this temperature, too.
+
+00:00:19.910 --> 00:00:21.503
+But they don’t fit together.
+
+00:00:21.963 --> 00:00:25.538
+So look at both at once, and draw the border around the whole cloud.
+
+00:00:25.938 --> 00:00:28.008
+And don’t raise too many alarms.
+
+00:00:28.008 --> 00:00:30.384
+Otherwise, nobody looks any more.

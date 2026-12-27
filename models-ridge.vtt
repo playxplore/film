@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:04.930
+Twelve points, and a very flexible curve.
+
+00:00:04.930 --> 00:00:06.816
+It goes through nearly all of them.
+
+00:00:07.216 --> 00:00:09.966
+But between the points, it jumps up and down.
+
+00:00:09.966 --> 00:00:11.358
+It has learned the chance.
+
+00:00:12.208 --> 00:00:14.828
+Regularization adds a price to the loss:
+
+00:00:14.828 --> 00:00:16.422
+big weights cost extra.
+
+00:00:16.842 --> 00:00:18.592
+The price is called alpha.
+
+00:00:18.592 --> 00:00:20.887
+A little of it, and the curve gets calm.
+
+00:00:21.327 --> 00:00:23.527
+Too much, and it’s nearly flat.
+
+00:00:23.527 --> 00:00:25.560
+It doesn’t follow the data any more.
+
+00:00:26.010 --> 00:00:27.960
+Ridge makes all weights smaller.
+
+00:00:27.960 --> 00:00:29.918
+Lasso sets some of them to zero.

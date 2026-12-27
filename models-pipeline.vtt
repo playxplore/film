@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:02.050 --> 00:00:04.370
+Before the training, you scale your data.
+
+00:00:04.370 --> 00:00:06.320
+It’s one harmless line of code.
+
+00:00:06.720 --> 00:00:10.574
+But if you scale before you split, the test data has already helped.
+
+00:00:11.014 --> 00:00:14.854
+This is called data leakage, and your score looks better than it is.
+
+00:00:15.784 --> 00:00:19.638
+A pipeline puts the preparation and the model into one box.
+
+00:00:20.078 --> 00:00:22.098
+In the training, the whole box learns.
+
+00:00:22.098 --> 00:00:25.008
+In the test, it only applies what it knows.
+
+00:00:25.908 --> 00:00:28.378
+And one question finds the worst leaks:
+
+00:00:28.378 --> 00:00:30.544
+do I have this value when I predict?

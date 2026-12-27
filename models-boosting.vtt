@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:05.310
+A random forest plants all its trees at the same time.
+
+00:00:05.310 --> 00:00:06.519
+There’s another way.
+
+00:00:06.919 --> 00:00:08.419
+Begin with the average.
+
+00:00:08.419 --> 00:00:10.736
+For each watch, a mistake is left.
+
+00:00:11.576 --> 00:00:16.014
+In gradient boosting, the next small tree learns exactly these mistakes.
+
+00:00:16.454 --> 00:00:19.404
+Add a bit of its answer, and look at what’s still wrong.
+
+00:00:19.404 --> 00:00:20.937
+Then comes the next tree.
+
+00:00:21.647 --> 00:00:24.084
+The learning rate says how big this bit is.
+
+00:00:24.494 --> 00:00:27.624
+At some point, the error on new data stops falling.
+
+00:00:27.624 --> 00:00:28.874
+Then stop, too.
+
+00:00:28.874 --> 00:00:30.256
+That’s early stopping.

@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:02.080 --> 00:00:03.280
+Your model works.
+
+00:00:03.280 --> 00:00:04.800
+But only on your laptop.
+
+00:00:05.230 --> 00:00:07.780
+To use it, others need a way to ask it.
+
+00:00:07.780 --> 00:00:08.883
+That’s deployment.
+
+00:00:09.373 --> 00:00:12.675
+Save the whole pipeline in a file, with a version number.
+
+00:00:13.605 --> 00:00:16.925
+A small service loads it, and waits at an endpoint.
+
+00:00:16.925 --> 00:00:19.914
+A request comes in, and a prediction goes out.
+
+00:00:20.874 --> 00:00:22.744
+Check every request first.
+
+00:00:22.744 --> 00:00:25.568
+A wrong unit makes a nice-looking, wrong answer.
+
+00:00:25.988 --> 00:00:29.038
+Give a new version only a few requests at first.
+
+00:00:29.038 --> 00:00:30.758
+If it fails, go back.
+
+00:00:30.758 --> 00:00:31.897
+That’s a rollback.
