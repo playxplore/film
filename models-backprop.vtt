@@ -3,32 +3,32 @@ WEBVTT
 00:00:02.070 --> 00:00:04.370
 The network has made a guess, and it’s wrong.
 
-00:00:04.370 --> 00:00:05.455
+00:00:04.370 --> 00:00:05.448
 Which weight was it?
 
-00:00:05.885 --> 00:00:07.465
+00:00:05.888 --> 00:00:07.518
 First the forward pass.
 
-00:00:07.465 --> 00:00:11.158
-The numbers go through the network, and the loss says how wrong it is.
+00:00:07.518 --> 00:00:11.436
+The numbers go through the network, and the loss tells you how wrong it is.
 
-00:00:12.108 --> 00:00:14.108
+00:00:12.386 --> 00:00:14.386
 Then comes backpropagation.
 
-00:00:14.108 --> 00:00:16.769
+00:00:14.386 --> 00:00:17.052
 It sends the error back, layer by layer.
 
-00:00:17.889 --> 00:00:20.489
+00:00:18.172 --> 00:00:20.772
 At each step, it multiplies by the slope.
 
-00:00:20.489 --> 00:00:21.755
+00:00:20.772 --> 00:00:22.045
 That’s the chain rule.
 
-00:00:22.225 --> 00:00:25.955
+00:00:22.525 --> 00:00:26.247
 So every weight gets its own gradient, in one single pass.
 
-00:00:26.375 --> 00:00:29.145
+00:00:26.667 --> 00:00:29.437
 Gradient descent moves each weight a little.
 
-00:00:29.145 --> 00:00:30.820
+00:00:29.437 --> 00:00:31.119
 Then the next guess is better.
